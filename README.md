@@ -1,13 +1,12 @@
 <!DOCTYPE HTML>
  <head>
    <h1><b>Hello im sky, these are what i contribute to</b></h1>
-<h2> <a href="https://github.com/ZonaSky/">ZonaSky</a> </h2>
- <h2> <a href="https://github.com/PieMC-Dev/">PieMC</a> </h2> 
-  <h2><a href="https://github.com/Mindful-Explorations/">Mindful Explorations</a> </h2>
-  <h2><a href="https://github.com/ArchevexMC">Archevex</a></h2>
+ <h2> <a href="https://github.com/PieMC-Dev/">PieMC</a> </h2> <h2>
+  <a href="https://aquar.is/">Aquaris Network</a>
+ </h2>
    <p> If you want to reach me! you can access me by these ways: </p>
    <ul>
-     <li> Discord: skyss0fly#3428 </li>
+     <li> Discord: skyss0fly </li>
      <li> Github: skyss0fly </li>
     </ul>
   </head>
